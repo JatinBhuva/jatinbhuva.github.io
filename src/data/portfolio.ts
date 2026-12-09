@@ -459,7 +459,7 @@ export const portfolio: PortfolioData = {
       { label: "GitHub", href: "https://github.com/JatinBhuva", icon: "code" },
       {
         label: "LinkedIn",
-        href: "https://linkedin.com/in/jatin-bhuva",
+        href: "https://in.linkedin.com/in/jatin-bhuva",
         icon: "person",
       },
       {
