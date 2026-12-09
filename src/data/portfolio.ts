@@ -473,7 +473,7 @@ export const portfolio: PortfolioData = {
     tagline: "ARCHITECTURAL CURATOR",
     links: [
       { label: "GitHub", href: "https://github.com/JatinBhuva" },
-      { label: "LinkedIn", href: "https://linkedin.com/in/jatin-bhuva" },
+      { label: "LinkedIn", href: "https://in.linkedin.com/in/jatin-bhuva" },
       { label: "Medium", href: "https://medium.com/@jatinbhuva" },
       { label: "Email", href: "mailto:bhuvajatin252@gmail.com" },
     ],
